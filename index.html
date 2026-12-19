@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>iTECHER — دفتر المدرس العراقي كلّه في تطبيق واحد</title>
+  <meta name="description" content="iTECHER تطبيق مجاني للمدرس العراقي: الجدول ومحاضرات اليوم، حضور الطلاب بالباركود، مكتبة مشفرة، كتب المنهج، وكيل يصنع الأسئلة من كتابك، وتعلم الإنكليزية. لأندرويد وويندوز وماك والآيفون.">
+  <meta name="theme-color" content="#0B2D5B">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta property="og:title" content="iTECHER — دفتر المدرس العراقي كلّه في تطبيق واحد">
+  <meta property="og:description" content="مجاني، يعمل بدون إنترنت، وبياناتك مشفرة على جهازك فقط.">
+  <meta property="og:image" content="assets/img/icon.webp">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plex-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="#top" aria-label="iTECHER"><img src="assets/img/logo_wordmark_white.webp" alt="iTECHER" width="132" height="41"></a>
+    <nav class="nav__links" aria-label="أقسام الموقع">
+      <a href="#features">المزايا</a>
+      <a href="#new">الجديد</a>
+      <a href="#screens">لقطات</a>
+      <a href="#privacy">الأمان</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn--sm btn--light" href="#download">تحميل مجاني</a>
+  </div>
+</header>
+
+<section class="hero">
+  <svg class="hero__swoosh" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-40 640 C 260 520, 520 120, 1240 40" />
+    <path d="M-40 700 C 340 560, 640 260, 1240 150" />
+  </svg>
+  <div class="hero__lines" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="eyebrow">تطبيق مجاني للمدرس العراقي</p>
+      <h1>دفترك المدرسي كلّه،<br><span>في مكان واحد.</span></h1>
+      <p class="lead">جدولك ومحاضرات اليوم، حضور الطلاب بالباركود، الدرجات، مكتبة ملفاتك، كتب المنهج، وكيل يصنع أسئلة الامتحان من كتابك، وكلمة إنكليزية جديدة كل دقيقة.</p>
+      <div class="hero__cta">
+        <a class="btn btn--accent" id="smartDownload" href="#download">
+          <span class="btn__ico" id="smartIcon" aria-hidden="true"></span>
+          <span id="smartLabel">حمّل التطبيق مجاناً</span>
+        </a>
+        <a class="btn btn--ghost" href="#download">كل الأجهزة</a>
+      </div>
+      <ul class="hero__pills" aria-label="باختصار">
+        <li>مجاني بالكامل</li>
+        <li>يعمل بدون إنترنت</li>
+        <li>بدون بريد أو حساب</li>
+        <li>بلا إعلانات ولا تتبّع</li>
+      </ul>
+    </div>
+    <div class="hero__art" aria-hidden="true">
+      <figure class="laptop"><img src="assets/shots/home.webp" alt="" width="1440" height="900"></figure>
+      <figure class="phone"><img src="assets/shots/home-mobile.webp" alt="" width="780" height="1688"></figure>
+    </div>
+  </div>
+  <svg class="hero__edge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 V40 C 360 95, 1080 -15, 1440 45 V90 Z"/></svg>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark">ماذا يفعل iTECHER؟</p>
+      <h2>كل ما تحمله في حقيبتك… في جيبك</h2>
+      <p>صمّمناه حول يوم المدرس العراقي: من أول حصة حتى تصحيح الأوراق في البيت.</p>
+    </header>
+
+    <div class="grid">
+      <article class="card card--wide">
+        <div class="card__ico" data-i="today"></div>
+        <h3>محاضرات اليوم تلقائياً</h3>
+        <p>تدخل جدولك الأسبوعي مرة واحدة، وكل صباح تجد في الرئيسية محاضرات اليوم بالترتيب والوقت، ويناديك التطبيق بلقبك: «أستاذ»، «ست»، «دكتور»…</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="qr"></div>
+        <h3>حضور بالباركود</h3>
+        <p>لكل طالب صورة باركود ترسلها له على الواتساب. افتح جلسة الحضور على الابتوب أو الموبايل: يعرض الطالب باركوده أمام الكاميرا فيُسجَّل حاضراً، وعند الإنهاء يُسجَّل الباقون غائبين.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="ai"></div>
+        <h3>وكيل الأسئلة وبنك الأسئلة</h3>
+        <p>ارفع فصلاً من الكتاب، اختر النوع والعدد والصعوبة، ويكتب لك أسئلة الامتحان مع الإجابات. احفظها في بنك أسئلتك واطبع نموذجين أ و ب بترويسة الوزارة.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="book"></div>
+        <h3>المنهج العراقي</h3>
+        <p>قائمة كتب المراحل والمواد. اضغط على الكتاب فتُفتح صفحته الخاصة في موقع المناهج، أو يُنزَّل مباشرة إلى مكتبتك.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="lock"></div>
+        <h3>مكتبة مشفّرة</h3>
+        <p>ملفاتك وأوراقك بمجلدات، مقفولة بتشفير AES-256 لا يفتحها غيرك.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="grade"></div>
+        <h3>سجل الدرجات العراقي</h3>
+        <p>الشهر الأول والثاني لكل فصل، ونصف السنة، والسعي والنهائي والدور الثاني محسوبة تلقائياً. استيراد وتصدير Excel، بطاقات الطلاب، وتصحيح ورقة الإجابة بكاميرا الموبايل.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="cal"></div>
+        <h3>تقويم وتنبيهات</h3>
+        <p>الامتحانات والاجتماعات والعطل، وتذكير قبل الموعد.</p>
+      </article>
+      <article class="card card--en">
+        <div class="card__body">
+        <div class="card__ico" data-i="en"></div>
+        <h3>إنكليزيتك، كل دقيقة</h3>
+        <p>دروس قصيرة بأسلوب الألعاب بلغة الصف والمدرسة، وكلمة جديدة مع معناها على شاشة القفل، وويدجت على شاشة الموبايل، ونافذة «كلمات اليوم» على سطح مكتب الويندوز.</p>
+        </div>
+        <div class="word" aria-hidden="true"><b id="wordEn">encourage</b><span id="wordAr">يشجّع</span></div>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="note"></div>
+        <h3>ملاحظات ومهام</h3>
+        <p>ملاحظة لكل محاضرة، ومهام اليوم، ولا شيء يضيع. ووضع داكن مريح للعين ليلاً.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="tools"></div>
+        <h3>أدوات الصف</h3>
+        <p>اختيار طالب عشوائي، مؤقت، تقسيم المجموعات، مخطط الجلوس، ووضع العرض على البروجكتر.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" data-i="note"></div>
+        <h3>دفتر التحضير</h3>
+        <p>حضّر كل درس بالخانات المعتمدة، واطلب مسودة من الذكاء الاصطناعي، واطبع تحضير الأسبوع كاملاً.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="screens" id="screens">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <p class="eyebrow">من داخل التطبيق</p>
+      <h2>واجهة عربية هادئة، مصمّمة للمدرّس</h2>
+    </header>
+  </div>
+  <div class="reel" tabindex="0" aria-label="لقطات من التطبيق">
+    <figure><img src="assets/shots/attendance.webp" alt="شاشة الحضور" width="1440" height="900"><figcaption>الحضور والدرجات لكل صف</figcaption></figure>
+    <figure><img src="assets/shots/barcode.webp" alt="الصف وبطاقات الباركود" width="1440" height="900"><figcaption>بطاقات الباركود للطلاب</figcaption></figure>
+    <figure><img loading="lazy" src="assets/shots/ai.webp" alt="وكيل الأسئلة" width="1440" height="900"><figcaption>وكيل الأسئلة من كتابك</figcaption></figure>
+    <figure><img loading="lazy" src="assets/shots/curriculum.webp" alt="المنهج العراقي" width="1440" height="900"><figcaption>كتب المنهج العراقي</figcaption></figure>
+    <figure><img loading="lazy" src="assets/shots/english.webp" alt="تعلم الإنكليزية" width="1440" height="900"><figcaption>مسار تعلم الإنكليزية</figcaption></figure>
+    <figure><img loading="lazy" src="assets/shots/schedule.webp" alt="الجدول الأسبوعي" width="1440" height="900"><figcaption>الجدول الأسبوعي</figcaption></figure>
+    <figure><img loading="lazy" src="assets/shots/calendar.webp" alt="التقويم" width="1366" height="820"><figcaption>التقويم والمواعيد</figcaption></figure>
+  </div>
+</section>
+
+<section class="news" id="new">
+  <div class="wrap wrap--narrow">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark">ما الجديد</p>
+      <h2>النسخة 1.2: دفتر المدرس كاملاً</h2>
+    </header>
+    <ul class="news__list">
+      <li><b>سجل الدرجات العراقي</b> بالأشهر ونصف السنة والسعي والنهائي والدور الثاني، مع Excel وتقارير PDF وبطاقات الطلاب.</li>
+      <li><b>تصحيح ورقة الإجابة بالكاميرا</b>: اطبع ورقة لكل طالب، وصوّرها بعد الامتحان فتظهر الدرجة.</li>
+      <li><b>دفتر التحضير اليومي</b> و<b>بنك الأسئلة</b> بنموذجين أ و ب بترويسة وزارة التربية.</li>
+      <li><b>السلوك والواجبات</b> لكل طالب، ورسالة واتساب لولي الأمر بنقرة.</li>
+      <li><b>التقويم الهجري والعطل الرسمية</b>، الخفارة وحصص الاحتياط، وأكثر من مدرسة أو دوام.</li>
+      <li><b>ابحث داخل كتبك</b>، و«اسأل الكتاب» بالذكاء الاصطناعي، وقراءة الكتب المصوّرة.</li>
+      <li><b>نقل بياناتك بين الموبايل واللابتوب</b> عبر نفس الـ Wi-Fi، ونسخ احتياطي تلقائي.</li>
+      <li><b>رمز دخول سريع</b> من 4 أرقام، وكلمة سر للحساب، وقفل تلقائي.</li>
+      <li>أكثر من <b>1000 كلمة وعبارة إنكليزية</b> مع تدريب النطق، وخط أكبر ووضع تباين، ولغة واجهة كوردية وإنكليزية (للقوائم والعناوين).</li>
+      <li>تنبيه داخل التطبيق عند صدور نسخة جديدة، وتذكير قبل كل حصة، ومثبّت ويندوز بأيقونة على سطح المكتب.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark">التحميل</p>
+      <h2>اختر جهازك</h2>
+      <p id="relInfo">آخر نسخة: <b id="relVer">—</b></p>
+    </header>
+
+    <div class="dl">
+      <article class="dl__card" data-os="android">
+        <div class="dl__top">
+          <span class="dl__os" data-i="android"></span>
+          <div><h3>أندرويد</h3><p>أندرويد 7 فما فوق</p></div>
+          <span class="dl__badge">جهازك</span>
+        </div>
+        <a class="btn btn--primary btn--block" data-file="iTECHER-Android.apk" href="#">تحميل ملف APK <small data-size="android"></small></a>
+        <details>
+          <summary>طريقة التثبيت</summary>
+          <ol>
+            <li>اضغط «تحميل» وانتظر حتى يكتمل.</li>
+            <li>افتح الملف من الإشعار أو من «الملفات ← التنزيلات».</li>
+            <li>إذا ظهرت «غير مسموح من هذا المصدر»: اضغط «الإعدادات» وفعّل «السماح من هذا المصدر» ثم ارجع.</li>
+            <li>إذا ظهر تحذير Play Protect: «مزيد من التفاصيل» ← «التثبيت على أي حال». يظهر لأن التطبيق ليس في المتجر.</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="dl__card" data-os="windows">
+        <div class="dl__top">
+          <span class="dl__os" data-i="windows"></span>
+          <div><h3>ويندوز</h3><p>ويندوز 10 و11 (64-بت)</p></div>
+          <span class="dl__badge">جهازك</span>
+        </div>
+        <a class="btn btn--primary btn--block" data-file="iTECHER-Windows-Setup.exe" href="#">تحميل لويندوز <small data-size="windowsSetup"></small></a>
+        <a class="dl__alt" data-file="iTECHER-Windows.zip" href="#">أو نسخة محمولة بدون تثبيت (ZIP) <small data-size="windows"></small></a>
+        <details>
+          <summary>طريقة التثبيت</summary>
+          <ol>
+            <li>شغّل الملف <b>iTECHER-Windows-Setup.exe</b> بعد اكتمال التحميل.</li>
+            <li>إذا ظهرت «<bdi>Windows protected your PC</bdi>»: اضغط «<bdi>More info</bdi>» ثم «<bdi>Run anyway</bdi>». <a href="#warnings">لماذا؟</a></li>
+            <li>اضغط «التالي» ثم «تثبيت». لا يحتاج كلمة سر المدير، ويضع أيقونة على سطح المكتب وفي قائمة ابدأ.</li>
+            <li>للتحديث: ثبّت النسخة الجديدة فوق القديمة، وبياناتك تبقى كما هي.</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="dl__card" data-os="mac">
+        <div class="dl__top">
+          <span class="dl__os" data-i="apple"></span>
+          <div><h3>ماك</h3><p>macOS 12 فما فوق</p></div>
+          <span class="dl__badge">جهازك</span>
+        </div>
+        <a class="btn btn--primary btn--block" data-file="iTECHER-macOS.zip" href="#">تحميل للماك <small data-size="mac"></small></a>
+        <details>
+          <summary>طريقة التثبيت</summary>
+          <ol>
+            <li>افتح الملف المضغوط، واسحب <b>iTECHER</b> إلى مجلد «التطبيقات».</li>
+            <li>أول مرة فقط: افتحه، وعند رسالة التحذير اذهب إلى «إعدادات النظام ← الخصوصية والأمان» واضغط «فتح على أي حال».</li>
+            <li>التحذير يظهر لأن التطبيق ليس من متجر آبل. بعد المرة الأولى يفتح عادياً.</li>
+          </ol>
+        </details>
+      </article>
+
+      <article class="dl__card dl__card--ios" data-os="ios">
+        <div class="dl__top">
+          <span class="dl__os" data-i="iphone"></span>
+          <div><h3>آيفون وآيباد</h3><p>من متصفح Safari</p></div>
+          <span class="dl__badge">جهازك</span>
+        </div>
+        <a class="btn btn--primary btn--block" href="app/">فتح نسخة الآيفون</a>
+        <details open>
+          <summary>أضفه إلى الشاشة الرئيسية</summary>
+          <ol>
+            <li>افتح هذه الصفحة في <b>Safari</b>، واضغط «فتح نسخة الآيفون».</li>
+            <li>اضغط زر المشاركة <span class="share" aria-label="زر المشاركة"></span> أسفل الشاشة.</li>
+            <li>اختر «إضافة إلى الشاشة الرئيسية» ثم «إضافة».</li>
+            <li>افتح iTECHER من أيقونته دائماً، فهكذا تبقى بياناتك محفوظة ويعمل بدون إنترنت.</li>
+          </ol>
+          <p class="note">آبل لا تسمح بتثبيت التطبيقات من خارج متجرها، لذلك نسخة الآيفون تعمل من المتصفح. فيها كل المزايا عدا البصمة وكلمة شاشة القفل والويدجت. احفظ نسخة احتياطية من الإعدادات بين حين وآخر.</p>
+        </details>
+      </article>
+    </div>
+
+    <p class="dl__also">على حاسبة لا تفتح هذه الروابط؟ نسخة المتصفح تعمل أيضاً على أي جهاز: <a href="app/">افتحها من هنا</a>.</p>
+  </div>
+</section>
+
+<section class="warn" id="warnings">
+  <div class="wrap wrap--narrow">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark">قبل التثبيت</p>
+      <h2>لماذا يظهر تحذير عند التثبيت؟</h2>
+      <p>كل جهاز يحذّر من أي تطبيق لا يأتي من متجره أو لا يحمل شهادة توقيع مدفوعة. التحذير لا يعني أن في الملف خطراً.</p>
+    </header>
+    <div class="warn__grid">
+      <article><h3>ويندوز</h3><p>رسالة «<bdi>Windows protected your PC</bdi>» (<bdi>SmartScreen</bdi>): اضغط «<bdi>More info</bdi>» ثم «<bdi>Run anyway</bdi>». تختفي الرسالة كلما زاد عدد من ثبّتوا التطبيق.</p></article>
+      <article><h3>أندرويد</h3><p>«تثبيت تطبيقات غير معروفة»: اسمح للمتصفح أو لمدير الملفات مرة واحدة. وإذا ظهر Play Protect: «مزيد من التفاصيل» ثم «التثبيت على أي حال».</p></article>
+      <article><h3>ماك</h3><p>«لا يمكن فتح التطبيق لأن المطوّر غير معروف»: إعدادات النظام ← الخصوصية والأمان ← «فتح على أي حال».</p></article>
+      <article><h3>آيفون</h3><p>لا تحذير: النسخة تعمل من Safari. أضفها إلى الشاشة الرئيسية وافتحها من أيقونتها دائماً لتبقى بياناتك محفوظة.</p></article>
+    </div>
+    <details class="warn__hash">
+      <summary>للمتقدمين: تحقّق أن الملف لم يتغيّر (SHA-256)</summary>
+      <p>بصمة كل ملف في هذه النسخة. على ويندوز: <code>certutil -hashfile الملف SHA256</code></p>
+      <ul id="hashes"><li>—</li></ul>
+    </details>
+  </div>
+</section>
+
+<section class="privacy" id="privacy">
+  <div class="wrap privacy__in">
+    <div>
+      <p class="eyebrow">الأمان والخصوصية</p>
+      <h2>بيانات طلابك لا تغادر جهازك</h2>
+      <p class="lead">لا خوادم، لا حسابات على الإنترنت، لا إعلانات، ولا عدّاد مستخدمين. هذا الموقع نفسه لا يضع أي أداة تتبّع.</p>
+    </div>
+    <ul class="checks">
+      <li><b>تشفير كامل</b>كل درجة وملف وملاحظة مقفولة بتشفير AES-256، والمفتاح لا يُحفظ إلا مقفولاً برمزك السري.</li>
+      <li><b>رمز استرجاع</b>إذا نسيت رمزك، رمز الاسترجاع الذي تكتبه على ورقة يفتح بياناتك. لا أحد غيرك يملكه.</li>
+      <li><b>حماية من التخمين</b>بعد عدة محاولات خاطئة يُقفل التطبيق لفترة تزداد مع كل خطأ.</li>
+      <li><b>منع لقطات الشاشة</b>خيار يمنع تصوير الدرجات على أندرويد، وقفل تلقائي حين تترك الجهاز.</li>
+      <li><b>نسخ احتياطي بيدك</b>انقل بياناتك بملف مشفّر بين الموبايل والحاسبة، بدون أي سحابة.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap wrap--narrow">
+    <header class="sec-head"><h2>أسئلة شائعة</h2></header>
+    <details><summary>هل التطبيق مجاني فعلاً؟</summary><p>نعم، مجاني بالكامل وبدون إعلانات أو اشتراك.</p></details>
+    <details><summary>هل يحتاج إنترنت؟</summary><p>لا. كل شيء يعمل بدون إنترنت. تحتاجه فقط لتنزيل كتاب من المنهج أو لاستخدام وكيل الأسئلة.</p></details>
+    <details><summary>كيف يعمل وكيل الأسئلة؟</summary><p>يستخدم الذكاء الاصطناعي Claude. تضع مفتاحك الخاص مرة واحدة من الإعدادات (التطبيق يشرح الخطوات الثلاث)، ويُرسل الفصل الذي تختاره فقط لتوليد الأسئلة.</p></details>
+    <details><summary>لماذا يظهر تحذير عند التثبيت؟</summary><p>لأن التطبيق يُوزَّع مباشرة من هذا الموقع وليس من المتاجر. الملفات تُبنى تلقائياً من الكود نفسه، والتحذير طبيعي لأي تطبيق خارج المتجر.</p></details>
+    <details><summary>كيف أنقل بياناتي إلى جهاز آخر؟</summary><p>أسهل طريقة: على الجهازين افتح الإعدادات ← «نقل البيانات بين الهاتف واللابتوب»، أرسل من جهاز وامسح الرمز من الآخر، وهما على نفس الـ Wi-Fi. أو احفظ «نسخة احتياطية» مشفّرة وانقل الملف بالفلاش.</p></details>
+    <details><summary>كيف أحدّث التطبيق؟</summary><p>يظهر لك شريط داخل التطبيق عند صدور نسخة جديدة. حمّلها من هنا: على أندرويد ثبّتها فوق القديمة، وعلى ويندوز شغّل المثبّت الجديد. بياناتك تبقى كما هي. نسخة الآيفون تتحدث وحدها.</p></details>
+    <details><summary>هل يدعم نظام الدرجات العراقي؟</summary><p>نعم: الشهر الأول والثاني لكل فصل، ونصف السنة، والسعي السنوي، والامتحان النهائي، والدور الثاني، وتُحسب الدرجة النهائية تلقائياً. درجة النجاح قابلة للتعديل.</p></details>
+    <details><summary>نسيت رمزي السري، ماذا أفعل؟</summary><p>إذا نسيت رمز الدخول السريع، ادخل بكلمة سر الحساب. وإذا نسيت كلمة السر، اختر «نسيت كلمة السر» واكتب رمز الاسترجاع الذي ظهر لك عند إنشاء الحساب. بدونه لا يمكن لأحد فتح البيانات، وهذا ما يحميها.</p></details>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="assets/img/logo_wordmark_white.webp" alt="iTECHER" width="150" height="46">
+    <p>صُنع للمدرس العراقي. <span id="footVer"></span></p>
+    <p class="foot__small">هذا الموقع لا يستخدم ملفات تتبّع ولا إحصاءات.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

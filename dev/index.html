@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iTECHER · المطور</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="dev.css">
+</head>
+<body class="dev">
+<header class="devbar">
+  <div class="wrap devbar__in">
+    <a href="../" class="devbar__logo"><img src="../assets/img/logo_wordmark_white.webp" alt="iTECHER" height="30"></a>
+    <span class="devbar__tag">صفحة المطور</span>
+  </div>
+</header>
+
+<main class="wrap wrap--narrow">
+  <section id="gate" class="panel gate">
+    <h1>صفحة المطور</h1>
+    <p class="muted">هذه الصفحة غير مرتبطة بأي مكان في الموقع. أدخل رمز المطور للمتابعة.</p>
+    <form id="gateForm" autocomplete="off">
+      <input id="code" type="password" dir="ltr" placeholder="XXXX-XXXX-XXXX-XXXX" aria-label="رمز المطور" required>
+      <button class="btn btn--accent" type="submit" id="gateBtn">دخول</button>
+    </form>
+    <p id="gateErr" class="err" hidden>الرمز غير صحيح.</p>
+  </section>
+
+  <div id="area" hidden>
+    <section class="panel">
+      <h2>لوحة المطور داخل التطبيق</h2>
+      <p>اللوحة موجودة في كل نسخ التطبيق لكنها مخفية عن المدرسين، وتطلب رمز المطور في كل مرة.</p>
+      <ol class="steps">
+        <li><b>الويندوز أو الأندرويد:</b> افتح التطبيق، ثم الإعدادات والأمان، ثم اضغط على بطاقة <b>"حول التطبيق"</b> سبع مرات متتالية وأدخل الرمز. تظهر "لوحة المطور" في القائمة على هذا الجهاز.</li>
+        <li><b>من المتصفح مباشرة:</b> افتح نسخة الويب على قسم المطور.</li>
+      </ol>
+      <a class="btn btn--accent" href="../app/?s=developer" target="_blank" rel="noopener">فتح لوحة المطور (نسخة الويب)</a>
+    </section>
+
+    <section class="panel">
+      <h2>الإصدار والتحميلات</h2>
+      <p id="ver" class="muted">…</p>
+      <div class="dlrow">
+        <a class="btn btn--ghost" href="../downloads/iTECHER-Android.apk">أندرويد</a>
+        <a class="btn btn--ghost" href="../downloads/iTECHER-Windows.zip">ويندوز</a>
+        <a class="btn btn--ghost" href="../downloads/iTECHER-macOS.zip">ماك</a>
+        <a class="btn btn--ghost" href="../app/" target="_blank" rel="noopener">الويب / الآيفون</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>روابط كتب المنهج</h2>
+      <p>لكل كتاب ضع رابط صفحته في موقع المناهج الرسمي (أو رابط ملف PDF مباشر). الكتب التي تبقى فارغة يفتحها التطبيق ببحث داخل موقع المناهج عن نفس الكتاب.</p>
+      <p class="muted">بعد التعديل اضغط "تنزيل catalog.json" وأرسل الملف لـ Claude لينشره، فيحدّثه التطبيق عند كل المدرسين خلال يوم.</p>
+      <div class="tools">
+        <input id="filter" type="search" placeholder="ابحث عن مرحلة أو مادة">
+        <span id="count" class="muted"></span>
+      </div>
+      <div id="cat"></div>
+      <div class="dlrow">
+        <button class="btn btn--accent" id="save" type="button">تنزيل catalog.json</button>
+        <button class="btn btn--ghost" id="copy" type="button">نسخ النص</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>الخصوصية والأمان</h2>
+      <ul class="steps">
+        <li>التطبيق لا يرسل أي بيانات استخدام، لذلك لا توجد هنا أرقام عن المستخدمين.</li>
+        <li>بيانات كل مدرس مشفرة على جهازه، ولا يمكن لهذه الصفحة أو للوحة المطور الوصول إليها.</li>
+        <li>هذه الصفحة تحمي نفسها بالرمز داخل المتصفح فقط، وهي لا تحتوي أي سر: كل ما فيها عام أصلاً (روابط الكتب والتحميلات).</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script src="dev.js"></script>
+</body>
+</html>

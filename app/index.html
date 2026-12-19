@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/itecher/app/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="iTECHER — تطبيق المدرس العراقي، نسخة الآيفون والمتصفح.">
+  <meta name="theme-color" content="#0B2D5B">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https: data: blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="iTECHER">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>iTECHER</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0B2D5B; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; color: #cfe0ff; font: 15px system-ui, sans-serif; }
+    #splash img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+    #splash .bar { width: 140px; height: 3px; border-radius: 3px; background: rgba(255,255,255,.15); overflow: hidden; }
+    #splash .bar i { display: block; width: 40%; height: 100%; background: #3B82F6; animation: s 1.1s ease-in-out infinite; }
+    @keyframes s { 0% { transform: translateX(260%); } 100% { transform: translateX(-120%); } }
+  </style>
+  <style>
+    #a2hs { position: fixed; z-index: 10; inset-inline: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); display: none; gap: 10px; align-items: center; padding: 12px 14px; border-radius: 14px; background: #fff; color: #0B2D5B; font: 14px/1.6 system-ui, sans-serif; box-shadow: 0 8px 30px rgba(0,0,0,.3); direction: rtl; }
+    #a2hs.on { display: flex; }
+    #a2hs p { margin: 0; flex: 1; }
+    #a2hs button { border: 0; background: #E5E7EB; color: #0B2D5B; border-radius: 8px; padding: 6px 10px; font: inherit; }
+  </style>
+  <!-- Flutter lays out its own RTL; platform views (camera) need an LTR host. -->
+  <style>flutter-view { direction: ltr; }</style>
+  <!-- QR reader for the attendance camera, served from this site (works offline). -->
+  <script id="mobile-scanner-zxing-wasm" src="zxing/reader.js"></script>
+  <script>
+    if (window.ZXingWASM) {
+      ZXingWASM.prepareZXingModule({
+        overrides: {
+          locateFile: (p, prefix) => p.endsWith('.wasm') ? new URL('zxing/' + p, document.baseURI).href : prefix + p,
+        },
+      });
+    }
+  </script>
+</head>
+<body>
+  <div id="splash">
+    <img src="icons/Icon-192.png" alt="">
+    <div class="bar"><i></i></div>
+    <div>جاري تجهيز iTECHER…</div>
+  </div>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    }
+    // Ask the browser to keep this app's storage (helps Safari not clear it).
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  </script>
+  <!-- Plan item 15: on iPhone, data is only kept safe when the app is opened
+       from its home-screen icon, so Safari users get a one-time hint. -->
+  <div id="a2hs" role="note">
+    <p>لتبقى بياناتك محفوظة ويعمل بدون إنترنت: اضغط زر المشاركة ⬆︎ ثم «إضافة إلى الشاشة الرئيسية»، وافتح iTECHER من أيقونته دائماً.</p>
+    <button type="button" id="a2hsClose">فهمت</button>
+  </div>
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var standalone = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+      var seen = false;
+      try { seen = localStorage.getItem('itecher.a2hs') === '1'; } catch (e) {}
+      if (!ios || standalone || seen) return;
+      var box = document.getElementById('a2hs');
+      box.classList.add('on');
+      document.getElementById('a2hsClose').onclick = function () {
+        box.classList.remove('on');
+        try { localStorage.setItem('itecher.a2hs', '1'); } catch (e) {}
+      };
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
