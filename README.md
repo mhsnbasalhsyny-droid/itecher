@@ -2,4 +2,4 @@
 
 صفحة تحميل تطبيق iTECHER للمدرس العراقي.
 
-Current release: 1.2.0 (2026-12-19).
+Current release: 1.3.0 (2026-12-26).
