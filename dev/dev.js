@@ -38,7 +38,7 @@
     }).catch(function () {});
     try {
       var r = await fetch('../catalog.json', { cache: 'no-store' });
-      if (r.ok) { var c = await r.json(); catalog.books = c.books || {}; catalog.stages = c.stages || {}; catalog.note = c.note; }
+      if (r.ok) { var c = await r.json(); catalog.books = c.books || {}; catalog.stages = c.stages || {}; catalog.note = c.note; catalog.geminiModels = c.geminiModels; catalog.calendar = c.calendar; }
     } catch (e) {}
     curriculum = await (await fetch('curriculum.json', { cache: 'no-store' })).json();
     render();
@@ -88,6 +88,8 @@
     var out = { v: 2, note: catalog.note || '', updated: new Date().toISOString().slice(0, 10), books: {}, stages: {} };
     Object.keys(catalog.books).sort().forEach(function (k) { if (catalog.books[k].indexOf('https://') === 0) out.books[k] = catalog.books[k]; });
     Object.keys(catalog.stages).sort().forEach(function (k) { if (catalog.stages[k].indexOf('https://') === 0) out.stages[k] = catalog.stages[k]; });
+    if (catalog.geminiModels) out.geminiModels = catalog.geminiModels;
+    if (catalog.calendar) out.calendar = catalog.calendar;
     return JSON.stringify(out, null, 1);
   }
 

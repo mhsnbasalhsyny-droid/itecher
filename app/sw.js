@@ -2,7 +2,7 @@
 // internet. Nothing about the teacher is ever sent anywhere: their data lives
 // encrypted in this browser only. Requests to other sites (AI, books) pass
 // through untouched and are never cached.
-const CACHE = 'itecher-web-7';
+const CACHE = 'itecher-web-9';
 
 self.addEventListener('install', () => self.skipWaiting());
 

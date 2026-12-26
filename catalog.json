@@ -2,5 +2,19 @@
   "v": 2,
   "note": "روابط كتب المنهج لتطبيق iTECHER. المفتاح: \"المرحلة|المادة\" كما في التطبيق. الرابط إما ملف PDF (يُنزَّل داخل التطبيق) أو صفحة الكتاب في موقع المناهج (تُفتح في المتصفح). يُعدَّل من صفحة المطور.",
   "books": {},
-  "stages": {}
+  "stages": {},
+  "geminiModels": {
+    "write": [
+      "gemini-4-hydrogen",
+      "gemini-3.8-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash-lite"
+    ],
+    "check": [
+      "gemini-3.6-flash",
+      "gemini-3.8-flash",
+      "gemini-4-hydrogen",
+      "gemini-3.5-flash-lite"
+    ]
+  }
 }
